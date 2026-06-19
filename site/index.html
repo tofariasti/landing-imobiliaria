@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ImobiMax | Encontre o Imóvel dos Seus Sonhos</title>
+  <meta name="description" content="Mais de 500 imóveis à venda e para alugar. Atendimento personalizado, documentação facilitada e tour virtual 360°. Agende sua visita pelo WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header__content">
+        <div class="header__logo">
+          <i class="fas fa-home"></i>
+          <span>ImobiMax</span>
+        </div>
+        
+        <nav class="header__nav" id="nav-menu">
+          <ul>
+            <li><a href="#home" class="nav-link">Início</a></li>
+            <li><a href="#imoveis" class="nav-link">Imóveis</a></li>
+            <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+            <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+            <li><a href="#contato" class="nav-link">Contato</a></li>
+          </ul>
+        </nav>
+        
+        <button class="header__toggle" id="nav-toggle" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+        
+        <a href="#contato" class="btn btn--primary header__cta">
+          <i class="fab fa-whatsapp"></i>
+          Fale com Corretor
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+    </div>
+    
+    <div class="container">
+      <div class="hero__wrapper">
+        <div class="hero__content">
+          <div class="hero__badge" data-aos="fade-down">
+            <i class="fas fa-award"></i>
+            <span>15 Anos Realizando Sonhos</span>
+          </div>
+          
+          <h1 class="hero__title" data-aos="fade-up" data-aos-delay="100">
+            Encontre o imóvel 
+            <span class="highlight">dos seus sonhos</span>
+          </h1>
+          
+          <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="200">
+            Mais de 500 imóveis à venda e para alugar. Atendimento personalizado, documentação facilitada 
+            e tour virtual 360°. Realize o sonho da casa própria com quem entende do assunto.
+          </p>
+          
+          <div class="hero__actions" data-aos="fade-up" data-aos-delay="300">
+            <a href="#imoveis" class="btn btn--primary btn--lg">
+              <i class="fas fa-search"></i>
+              Ver Imóveis
+            </a>
+            <a href="#contato" class="btn btn--outline btn--lg">
+              <i class="fas fa-calendar-check"></i>
+              Agendar Visita
+            </a>
+          </div>
+
+          <div class="hero__stats" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat">
+              <div class="stat__number" data-count="500">0</div>
+              <div class="stat__label">Imóveis</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="98">0</div>
+              <div class="stat__label">Satisfação</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="15">0</div>
+              <div class="stat__label">Anos no Mercado</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Imóveis em Destaque -->
+  <section class="imoveis" id="imoveis">
+    <div class="container">
+      <header class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Imóveis em <span class="highlight">Destaque</span></h2>
+        <p class="section-subtitle">Selecionamos os melhores imóveis para você</p>
+      </header>
+
+      <div class="imoveis-grid">
+        <!-- Imóvel 1 -->
+        <article class="imovel-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" alt="Apartamento moderno" loading="lazy">
+            <span class="imovel-card__badge imovel-card__badge--sale">Venda</span>
+          </div>
+          <div class="imovel-card__content">
+            <h3 class="imovel-card__title">Apartamento Moderno</h3>
+            <p class="imovel-card__address">
+              <i class="fas fa-map-marker-alt"></i>
+              Bela Vista, Porto Alegre - RS
+            </p>
+            <div class="imovel-card__features">
+              <span><i class="fas fa-ruler-combined"></i> 85m²</span>
+              <span><i class="fas fa-bed"></i> 3 quartos</span>
+              <span><i class="fas fa-bath"></i> 2 banheiros</span>
+              <span><i class="fas fa-car"></i> 2 vagas</span>
+            </div>
+            <div class="imovel-card__footer">
+              <p class="imovel-card__price">R$ 450.000</p>
+              <a href="#contato" class="btn btn--small btn--whatsapp" data-imovel="Apartamento Moderno - Bela Vista">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 2 -->
+        <article class="imovel-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&h=400&fit=crop" alt="Casa em condomínio" loading="lazy">
+            <span class="imovel-card__badge imovel-card__badge--sale">Venda</span>
+          </div>
+          <div class="imovel-card__content">
+            <h3 class="imovel-card__title">Casa em Condomínio</h3>
+            <p class="imovel-card__address">
+              <i class="fas fa-map-marker-alt"></i>
+              Três Figueiras, Porto Alegre - RS
+            </p>
+            <div class="imovel-card__features">
+              <span><i class="fas fa-ruler-combined"></i> 220m²</span>
+              <span><i class="fas fa-bed"></i> 4 quartos</span>
+              <span><i class="fas fa-bath"></i> 3 banheiros</span>
+              <span><i class="fas fa-car"></i> 3 vagas</span>
+            </div>
+            <div class="imovel-card__footer">
+              <p class="imovel-card__price">R$ 980.000</p>
+              <a href="#contato" class="btn btn--small btn--whatsapp" data-imovel="Casa em Condomínio - Três Figueiras">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 3 -->
+        <article class="imovel-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop" alt="Cobertura de luxo" loading="lazy">
+            <span class="imovel-card__badge imovel-card__badge--sale">Venda</span>
+          </div>
+          <div class="imovel-card__content">
+            <h3 class="imovel-card__title">Cobertura de Luxo</h3>
+            <p class="imovel-card__address">
+              <i class="fas fa-map-marker-alt"></i>
+              Moinhos de Vento, Porto Alegre - RS
+            </p>
+            <div class="imovel-card__features">
+              <span><i class="fas fa-ruler-combined"></i> 180m²</span>
+              <span><i class="fas fa-bed"></i> 3 quartos</span>
+              <span><i class="fas fa-bath"></i> 3 banheiros</span>
+              <span><i class="fas fa-car"></i> 3 vagas</span>
+            </div>
+            <div class="imovel-card__footer">
+              <p class="imovel-card__price">R$ 1.250.000</p>
+              <a href="#contato" class="btn btn--small btn--whatsapp" data-imovel="Cobertura de Luxo - Moinhos de Vento">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 4 -->
+        <article class="imovel-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=400&fit=crop" alt="Apartamento para alugar" loading="lazy">
+            <span class="imovel-card__badge imovel-card__badge--rent">Aluguel</span>
+          </div>
+          <div class="imovel-card__content">
+            <h3 class="imovel-card__title">Apartamento Completo</h3>
+            <p class="imovel-card__address">
+              <i class="fas fa-map-marker-alt"></i>
+              Centro, Porto Alegre - RS
+            </p>
+            <div class="imovel-card__features">
+              <span><i class="fas fa-ruler-combined"></i> 65m²</span>
+              <span><i class="fas fa-bed"></i> 2 quartos</span>
+              <span><i class="fas fa-bath"></i> 1 banheiro</span>
+              <span><i class="fas fa-car"></i> 1 vaga</span>
+            </div>
+            <div class="imovel-card__footer">
+              <p class="imovel-card__price">R$ 2.500<span>/mês</span></p>
+              <a href="#contato" class="btn btn--small btn--whatsapp" data-imovel="Apartamento Completo - Centro">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 5 -->
+        <article class="imovel-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&h=400&fit=crop" alt="Kitnet para estudantes" loading="lazy">
+            <span class="imovel-card__badge imovel-card__badge--rent">Aluguel</span>
+          </div>
+          <div class="imovel-card__content">
+            <h3 class="imovel-card__title">Kitnet Mobiliada</h3>
+            <p class="imovel-card__address">
+              <i class="fas fa-map-marker-alt"></i>
+              Cidade Baixa, Porto Alegre - RS
+            </p>
+            <div class="imovel-card__features">
+              <span><i class="fas fa-ruler-combined"></i> 35m²</span>
+              <span><i class="fas fa-bed"></i> 1 quarto</span>
+              <span><i class="fas fa-bath"></i> 1 banheiro</span>
+              <span><i class="fas fa-car"></i> Sem vaga</span>
+            </div>
+            <div class="imovel-card__footer">
+              <p class="imovel-card__price">R$ 1.200<span>/mês</span></p>
+              <a href="#contato" class="btn btn--small btn--whatsapp" data-imovel="Kitnet Mobiliada - Cidade Baixa">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 6 -->
+        <article class="imovel-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="imovel-card__image">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop" alt="Casa comercial" loading="lazy">
+            <span class="imovel-card__badge imovel-card__badge--rent">Aluguel</span>
+          </div>
+          <div class="imovel-card__content">
+            <h3 class="imovel-card__title">Casa Comercial</h3>
+            <p class="imovel-card__address">
+              <i class="fas fa-map-marker-alt"></i>
+              Auxiliadora, Porto Alegre - RS
+            </p>
+            <div class="imovel-card__features">
+              <span><i class="fas fa-ruler-combined"></i> 150m²</span>
+              <span><i class="fas fa-bed"></i> 5 salas</span>
+              <span><i class="fas fa-bath"></i> 2 banheiros</span>
+              <span><i class="fas fa-car"></i> 2 vagas</span>
+            </div>
+            <div class="imovel-card__footer">
+              <p class="imovel-card__price">R$ 4.800<span>/mês</span></p>
+              <a href="#contato" class="btn btn--small btn--whatsapp" data-imovel="Casa Comercial - Auxiliadora">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <header class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Por que escolher a <span class="highlight">ImobiMax</span>?</h2>
+        <p class="section-subtitle">Experiência e comprometimento para realizar seu sonho</p>
+      </header>
+
+      <div class="diferenciais-grid">
+        <article class="diferencial-card" data-aos="fade-right" data-aos-delay="100">
+          <div class="diferencial-card__icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3 class="diferencial-card__title">Atendimento Personalizado</h3>
+          <p class="diferencial-card__text">
+            Equipe especializada dedicada a entender suas necessidades e encontrar o imóvel perfeito para você.
+          </p>
+        </article>
+
+        <article class="diferencial-card" data-aos="fade-left" data-aos-delay="100">
+          <div class="diferencial-card__icon">
+            <i class="fas fa-file-contract"></i>
+          </div>
+          <h3 class="diferencial-card__title">Documentação Facilitada</h3>
+          <p class="diferencial-card__text">
+            Assessoria completa na documentação e burocracia. Cuidamos de tudo para você com segurança e agilidade.
+          </p>
+        </article>
+
+        <article class="diferencial-card" data-aos="fade-right" data-aos-delay="200">
+          <div class="diferencial-card__icon">
+            <i class="fas fa-vr-cardboard"></i>
+          </div>
+          <h3 class="diferencial-card__title">Tour Virtual 360°</h3>
+          <p class="diferencial-card__text">
+            Visite os imóveis de onde estiver com nosso tour virtual em 360°. Conforto e praticidade para você.
+          </p>
+        </article>
+
+        <article class="diferencial-card" data-aos="fade-left" data-aos-delay="200">
+          <div class="diferencial-card__icon">
+            <i class="fas fa-hand-holding-usd"></i>
+          </div>
+          <h3 class="diferencial-card__title">Financiamento Assistido</h3>
+          <p class="diferencial-card__text">
+            Ajudamos você a conquistar o financiamento ideal com as melhores taxas e condições do mercado.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Processo -->
+  <section class="processo">
+    <div class="container">
+      <header class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Como <span class="highlight">funciona</span>?</h2>
+        <p class="section-subtitle">4 passos simples para encontrar seu imóvel ideal</p>
+      </header>
+
+      <div class="processo-timeline">
+        <article class="processo-step" data-aos="fade-up" data-aos-delay="100">
+          <div class="processo-step__number">1</div>
+          <div class="processo-step__icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h3 class="processo-step__title">Busca</h3>
+          <p class="processo-step__text">
+            Conte-nos o que procura e encontraremos as melhores opções para você.
+          </p>
+        </article>
+
+        <article class="processo-step" data-aos="fade-up" data-aos-delay="200">
+          <div class="processo-step__number">2</div>
+          <div class="processo-step__icon">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <h3 class="processo-step__title">Visita</h3>
+          <p class="processo-step__text">
+            Agende visitas aos imóveis selecionados com nossos corretores especializados.
+          </p>
+        </article>
+
+        <article class="processo-step" data-aos="fade-up" data-aos-delay="300">
+          <div class="processo-step__number">3</div>
+          <div class="processo-step__icon">
+            <i class="fas fa-file-signature"></i>
+          </div>
+          <h3 class="processo-step__title">Documentação</h3>
+          <p class="processo-step__text">
+            Cuidamos de toda a parte burocrática e documentação necessária.
+          </p>
+        </article>
+
+        <article class="processo-step" data-aos="fade-up" data-aos-delay="400">
+          <div class="processo-step__number">4</div>
+          <div class="processo-step__icon">
+            <i class="fas fa-key"></i>
+          </div>
+          <h3 class="processo-step__title">Chaves</h3>
+          <p class="processo-step__text">
+            Pronto! Seu novo imóvel está esperando por você. Seja bem-vindo!
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <header class="section-header" data-aos="fade-up">
+        <h2 class="section-title">O que dizem nossos <span class="highlight">clientes</span></h2>
+        <p class="section-subtitle">Histórias reais de quem realizou o sonho da casa própria</p>
+      </header>
+
+      <div class="depoimentos-grid">
+        <article class="depoimento-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="depoimento-card__stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="depoimento-card__text">
+            "Encontrei meu apartamento dos sonhos com a ImobiMax! O atendimento foi excepcional, desde a primeira visita até a entrega das chaves. Super recomendo!"
+          </p>
+          <div class="depoimento-card__author">
+            <img src="https://i.pravatar.cc/150?img=5" alt="Ana Paula Santos">
+            <div>
+              <p class="depoimento-card__name">Ana Paula Santos</p>
+              <p class="depoimento-card__role">Apartamento - Bela Vista</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="depoimento-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="depoimento-card__stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="depoimento-card__text">
+            "Profissionalismo e transparência em todas as etapas. A equipe me ajudou com o financiamento e toda a documentação. Estou muito feliz na minha casa nova!"
+          </p>
+          <div class="depoimento-card__author">
+            <img src="https://i.pravatar.cc/150?img=12" alt="Carlos Eduardo Silva">
+            <div>
+              <p class="depoimento-card__name">Carlos Eduardo Silva</p>
+              <p class="depoimento-card__role">Casa - Três Figueiras</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="depoimento-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="depoimento-card__stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="depoimento-card__text">
+            "O tour virtual 360° foi essencial para escolher minha cobertura. Pude ver todos os detalhes antes da visita presencial. Excelente experiência!"
+          </p>
+          <div class="depoimento-card__author">
+            <img src="https://i.pravatar.cc/150?img=32" alt="Juliana Ferreira">
+            <div>
+              <p class="depoimento-card__name">Juliana Ferreira</p>
+              <p class="depoimento-card__role">Cobertura - Moinhos de Vento</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato / Formulário -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="contato-wrapper">
+        <div class="contato-info" data-aos="fade-right">
+          <h2 class="contato-info__title">Entre em <span class="highlight">contato</span></h2>
+          <p class="contato-info__text">
+            Preencha o formulário abaixo e entraremos em contato via WhatsApp para entender suas necessidades e encontrar o imóvel perfeito para você.
+          </p>
+
+          <div class="contato-info__items">
+            <div class="contato-info__item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Endereço</h4>
+                <p>Av. Carlos Gomes, 1234 - Sala 501<br>Porto Alegre - RS, 90480-003</p>
+              </div>
+            </div>
+
+            <div class="contato-info__item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Telefone</h4>
+                <p>(51) 3333-4444<br>(51) 98903-0405</p>
+              </div>
+            </div>
+
+            <div class="contato-info__item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Horário</h4>
+                <p>Segunda a Sexta: 9h às 18h<br>Sábados: 9h às 13h</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contato-form" id="contact-form" data-aos="fade-left">
+          <h3 class="contato-form__title">Fale conosco pelo WhatsApp</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nome completo *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Telefone *</label>
+              <input type="tel" id="phone" name="phone" placeholder="(51) 99999-9999" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="interesse">Tipo de interesse *</label>
+              <select id="interesse" name="interesse" required>
+                <option value="">Selecione...</option>
+                <option value="Comprar">Comprar</option>
+                <option value="Alugar">Alugar</option>
+                <option value="Vender">Vender meu imóvel</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="tipo">Tipo de imóvel</label>
+              <select id="tipo" name="tipo">
+                <option value="">Selecione...</option>
+                <option value="Casa">Casa</option>
+                <option value="Apartamento">Apartamento</option>
+                <option value="Terreno">Terreno</option>
+                <option value="Comercial">Comercial</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regiao">Região/Bairro de interesse</label>
+              <input type="text" id="regiao" name="regiao" placeholder="Ex: Bela Vista, Centro">
+            </div>
+
+            <div class="form-group">
+              <label for="faixa">Faixa de preço</label>
+              <input type="text" id="faixa" name="faixa" placeholder="Ex: R$ 300.000 a R$ 500.000">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem adicional</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos mais sobre o que você procura..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--full">
+            <i class="fab fa-whatsapp"></i>
+            Enviar pelo WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 class="footer-section__title">ImobiMax</h3>
+          <p class="footer-section__text">
+            Há 15 anos ajudando pessoas a realizarem o sonho da casa própria com profissionalismo, transparência e comprometimento.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section__title">Links Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#imoveis">Imóveis</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section__title">Serviços</h3>
+          <ul class="footer-links">
+            <li><a href="#imoveis">Compra</a></li>
+            <li><a href="#imoveis">Venda</a></li>
+            <li><a href="#imoveis">Aluguel</a></li>
+            <li><a href="#contato">Avaliação de Imóveis</a></li>
+            <li><a href="#contato">Financiamento</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section__title">Contato</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              Av. Carlos Gomes, 1234 - Sala 501<br>Porto Alegre - RS
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              (51) 3333-4444
+            </li>
+            <li>
+              <i class="fab fa-whatsapp"></i>
+              (51) 98903-0405
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              contato@imobimax.com.br
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ImobiMax. Todos os direitos reservados.</p>
+        <p class="footer-credits">
+          Desenvolvido por <a href="https://tofariasti.github.io/" target="_blank" rel="noopener noreferrer">Tiago O. de Farias</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/5551989030405?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ImobiMax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." 
+     class="whatsapp-float" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- AOS Library -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  
+  <!-- Main JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
